@@ -524,6 +524,9 @@ This repository accompanies our survey **World Model for Robot Learning: A Compr
 - **[arXiv'26.05] EA-WM** — *EA-WM: Event-Aware Generative World Model with Structured Kinematic-to-Visual Action Fields*  
   [![arXiv](https://img.shields.io/badge/arXiv-2605.06192-b31b1b.svg)](https://arxiv.org/abs/2605.06192)
 
+- **[arXiv'26.07] ContactFlow** — *ContactFlow: A video action conditioning that transfers across embodiments*  
+  [![arXiv](https://img.shields.io/badge/arXiv-2607.26579-b31b1b.svg)](https://arxiv.org/abs/2607.26579)
+
 ---
 
 <a id="benchmarks-for-evaluation-world-model"></a>
